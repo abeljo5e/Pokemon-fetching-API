@@ -3,21 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pokémon Fetcher</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1 style="text-align: center;color: yellow;-webkit-text-stroke: 2px black;">Pokemon Fetcher</h1>
+    <h1 style="text-align: center;color: yellow;-webkit-text-stroke: 2px black;">Pokémon Fetcher</h1>
     <button id="mode-toggle" onclick="mode()">Toggle Mode</button><br><br><br>
-    <div id="content">
+    <main id="content">
         <div id="search">
-            <input id="pokemon-name" placeholder="enter name of pokemon " type="text">
-            <button  id="a" onclick="fetchData()">Fetch pokemon</button><br>
+            <input id="pokemon-name" placeholder="Enter a Pokémon name" type="text" autocomplete="off" aria-label="Pokémon name">
+            <button id="a" onclick="fetchData()">Fetch Pokémon</button>
         </div>
+        <p id="status" role="status" aria-live="polite"></p>
         <div id="image">
-            <img src="" alt="pokemon image" id="pokemonsprite" style="display:none">
+            <img src="" alt="Pokémon sprite" id="pokemonsprite" style="display:none">
         </div>
-    </div>
+    </main>
     <script src="index2.js"></script>
 </body>
 </html>
